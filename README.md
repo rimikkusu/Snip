@@ -2,18 +2,24 @@
 
 Ask about part of your screen, a set of photos, text or a PDF. Snip displays the answer in a small overlay and copies it to your clipboard. You can keep working in the same window and use the keyboard to browse earlier answers.
 
-## Download Snip v4.2.0
+## Download Snip v4.2.1
 
 | Windows 10 or 11, 64-bit | How to run |
 | --- | --- |
-| [**Standalone EXE**](https://github.com/rimikkusu/Snip/releases/download/v4.2.0/Snip-v4.2.0.exe) | Save **Snip-v4.2.0.exe** in a folder you can write to and open it. |
-| [**Complete app ZIP**](https://github.com/rimikkusu/Snip/releases/download/v4.2.0/Snip-v4.2.0-win-x64.zip) | Extract the archive and run **Snip 4.2.0.exe**. It includes this guide, the license and third-party notices. |
+| [**Standalone EXE**](https://github.com/rimikkusu/Snip/releases/download/v4.2.1/Snip-v4.2.1.exe) | Save **Snip-v4.2.1.exe** in a folder you can write to and open it. |
+| [**Complete app ZIP**](https://github.com/rimikkusu/Snip/releases/download/v4.2.1/Snip-v4.2.1-win-x64.zip) | Extract the archive and run **Snip 4.2.1.exe**. It includes this guide, the license and third-party notices. |
 
 Both downloads include .NET and the native libraries. No separate installation is needed. Snip is free to use. AI requests require internet access and your own provider API key. Your provider may charge for requests.
 
-[Release notes](https://github.com/rimikkusu/Snip/releases/tag/v4.2.0) · [All releases](https://github.com/rimikkusu/Snip/releases)
+[Release notes](https://github.com/rimikkusu/Snip/releases/tag/v4.2.1) · [All releases](https://github.com/rimikkusu/Snip/releases)
 
-## What's new since v4.1.0
+## What's new in v4.2.1
+
+Hold **Alt** and press **Left** to go back one answer or **Right** to go forward. If the overlay is hidden, either shortcut first brings back the latest answer.
+
+Plain **Left** and **Right** now stay with the app you're using, so moving the cursor won't change the answer or overwrite your clipboard. **Up / Down** still scroll the answer. Photo review still uses plain **Left / Right**.
+
+## Previously added in v4.2.0
 
 ### Added
 
@@ -57,16 +63,16 @@ Press **F2** again to review the set. Use **Left / Right** to select a photo and
 | Alt+C / F1 | Open a prompt / toggle follow-up mode |
 | Ctrl+Alt+P / M / R | Change provider, model or supported reasoning level |
 | Esc+1 / Esc+2 | Hide the answer / show the last answer |
-| Left / Right | Browse answers while listening |
+| Alt+Left / Alt+Right | Previous / next answer while listening |
 | Up / Down | Scroll the answer |
 | Ctrl+Alt+O | Open the control center |
 | Ctrl+Alt+Shift+Esc | Cancel the current request |
 
-For the full list, open the control center and press **Ctrl+3**. Pause listening to return the arrow keys to the app underneath.
+For the full list, open the control center and press **Ctrl+3**. Pause listening to use **Alt+Left** and **Alt+Right** for browser navigation.
 
 ## Updating Snip
 
-**Coming from v4.1.0?** Open **Settings → About → Check for updates**, choose **Get v4.2.0**, quit the old copy and run the new download from a fresh folder. Versions without a checker can use the download links above.
+**Coming from v4.1.0?** Open **Settings → About → Check for updates**, choose **Get v4.2.1**, quit the old copy and run the new download from a fresh folder. Versions without a checker can use the download links above.
 
 **Starting with v4.2.0**, Snip checks GitHub at startup and hourly. Open **Settings → About** to check immediately. When an update is available, choose **Update and restart** in the control center. Snip verifies the signed release information and file contents before restarting. The executable keeps its filename, so existing shortcuts still work. Check **About** for the installed version.
 
