@@ -1,0 +1,46 @@
+Snip Freeware License
+Copyright © 2026 rimikkusu. All rights reserved.
+
+1. Free use
+
+You may download, install and run Snip at no charge for personal or
+business use. You may make copies needed for installation and backup.
+This permission is non-exclusive and non-transferable. You may share
+links to the official downloads at https://github.com/rimikkusu/Snip.
+
+Snip includes no subscription or credit for third-party AI services.
+Your provider's terms and charges apply separately.
+
+2. Ownership and restrictions
+
+rimikkusu retains all rights in the original Snip software, artwork and
+documentation. This license grants permission to use Snip. It does not
+transfer ownership or grant a right to sublicense it.
+
+Except as allowed above or by applicable law, you need prior written
+permission from rimikkusu to:
+
+- Copy, modify, translate or create derivative works of Snip.
+- Publish, redistribute, mirror, sell, rent or bundle any part of Snip,
+  even if you provide it free of charge.
+- Repackage or rebrand Snip, present it as your own, or use its protected
+  code, graphics, interface artwork or text to make a copy or clone.
+- Remove or alter copyright, attribution or license notices.
+
+3. Other rights
+
+These terms apply only to material owned by rimikkusu. Third-party
+components remain subject to their own licenses. See THIRD-PARTY-NOTICES.txt.
+These terms do not limit rights granted under the GitHub Terms of Service
+to view or fork this repository on GitHub, or rights that applicable law
+does not allow a license to restrict.
+
+4. Disclaimer
+
+To the extent permitted by applicable law, Snip is provided "as is",
+without warranties of any kind. You are responsible for reviewing what
+you send to a provider and checking its answers. To the extent permitted
+by law, the copyright holder is not liable for damages arising from use
+of Snip. Mandatory consumer rights remain unaffected.
+
+For permission requests, contact rimikkusu via https://github.com/rimikkusu.

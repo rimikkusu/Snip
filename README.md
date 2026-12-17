@@ -1,80 +1,79 @@
 # Snip
 
-Snip is a Windows desktop app that sends screenshots, text prompts and questions about your PDFs to an AI model you choose. Answers appear in a small overlay and are copied to your clipboard automatically.
+Ask about part of your screen, a set of photos, text or a PDF. Snip displays the answer in a small overlay and copies it to your clipboard. You can keep working in the same window and use the keyboard to browse earlier answers.
 
-Press **Start Listening** to run Snip from the system tray. Capture a region, read the answer and browse previous answers using shortcuts, without focusing the overlay.
+## Download Snip v4.2.0
 
-## Download 4.1.0
-
-| Download | Contents |
+| Windows 10 or 11, 64-bit | How to run |
 | --- | --- |
-| [**Windows EXE**](https://github.com/rimikkusu/Snip/releases/download/v4.1.0/Snip-v4.1.0.exe) | Standalone app with all dependencies included |
-| [**Complete app ZIP**](https://github.com/rimikkusu/Snip/releases/download/v4.1.0/Snip-v4.1.0-win-x64.zip) | All exported app files, ready to extract and run |
+| [**Standalone EXE**](https://github.com/rimikkusu/Snip/releases/download/v4.2.0/Snip-v4.2.0.exe) | Save **Snip-v4.2.0.exe** in a folder you can write to and open it. |
+| [**Complete app ZIP**](https://github.com/rimikkusu/Snip/releases/download/v4.2.0/Snip-v4.2.0-win-x64.zip) | Extract the archive and run **Snip 4.2.0.exe**. It includes this guide, the license and third-party notices. |
 
-For Windows 10/11, 64-bit. AI requests require an internet connection and an API key for the provider you use.
+Both downloads include .NET and the native libraries. No separate installation is needed. Snip is free to use. AI requests require internet access and your own provider API key. Your provider may charge for requests.
 
-## What it does
+[Release notes](https://github.com/rimikkusu/Snip/releases/tag/v4.2.0) · [All releases](https://github.com/rimikkusu/Snip/releases)
 
-- **Screenshot questions:** select part of your screen and ask about its text, code or visual content.
-- **Text prompts:** ask a question without taking a screenshot, or add instructions to a capture.
-- **PDF questions:** load documents and let Snip retrieve relevant excerpts or pages for your question.
-- **Follow-up questions and capture queues:** continue a conversation or send several captures together.
-- **Answer history:** browse questions and answers, with optional local saving of captured images.
-- **Provider choice:** use OpenAI or Gemini directly, or choose models through OpenRouter.
+## What's new since v4.1.0
 
-## What's new in 4.1.0
+### Added
 
-- **OpenRouter support:** searchable model catalog, image-support indicators and manual model-ID entry.
-- **Updated OpenAI choices:** GPT-6 and GPT-6.1 entries; GPT-5.5 and older options removed from the selector.
-- **Classic theme:** plain white and gray styling with the same layout as Dark.
-- **Simpler overlay:** answer text only, automatic copying and keyboard navigation from the tray.
-- **Restored overlay shortcuts:** **Esc+1** hides the overlay; **Esc+2** restores the last answer.
-- **OCR/image fallback:** uses the original capture when OCR is unsuitable, including code and visual questions.
-- **Clearer history:** question and answer shown together, with capture previews, zoom and search.
-- **About and diagnostics:** version information, GitHub update checks and recent error details.
-- **Secure key storage:** separate provider keys saved with Windows DPAPI encryption.
+- **Direct Anthropic support.** Choose Claude alongside OpenAI, Gemini and OpenRouter. Save and test an Anthropic key in **Settings → Providers**.
+- **Up to five images per question.** Press **F2** to start a set. Capture several regions or import JPEG, PNG or BMP files. Press **F3** when you're ready for one answer.
+- **Keyboard help.** Press **Ctrl+Alt+H** for eight everyday shortcuts in the top-right corner. Press it again or use **Esc** to dismiss it.
+- **In-app updates.** New releases can include a message from the publisher. Use **Update and restart** to install a verified Windows download. Critical releases can require an update to continue.
 
-## How to install
+### Changed and improved
 
-### Standalone EXE
+- **Single capture stays quick.** While listening, press **Ctrl+Alt+S**, drag over a region and release to send. You only enter multi-screenshot mode when you choose it.
+- **Clearer feedback.** Each capture in a set shows its number and the send shortcut. The fifth image waits for you. If sending fails, you can retry the same set.
+- **More model choices.** Updated the OpenAI, Gemini and Claude lists and improved the OpenRouter picker. Snip remembers your last model for each provider. Available models depend on your account.
+- **Easier reading.** Shortcut help follows the overlay style and uses solid black or white text. Both Dark and Classic themes keep the same layout.
 
-1. Download **Windows EXE** from the table above.
-2. Save `Snip-v4.1.0.exe` in a folder of your choice.
-3. Double-click it to start Snip.
+## First question
 
-No installer or separate .NET installation is required; the executable includes its dependencies.
+1. Open **Settings → Providers**, select a provider, save your API key and choose **Test**. Snip protects saved keys with Windows DPAPI for your user account.
+2. Under **Capture → AI**, choose a model that accepts images. Optionally enter your usual request in **Capture → Instructions**. For PDF questions, add files under **Documents**.
+3. Select **Start Listening** or press **Ctrl+Alt+Shift+L**. In App or Both mode, use **Ctrl+Alt+S** to select the area you want to ask about.
 
-### Complete app ZIP
+Snip sends the content needed for your question to the provider you select. Check your captures for sensitive information before sharing them.
 
-1. Download **Complete app ZIP** and extract it.
-2. Open the extracted folder and run **Snip 4.1.0.exe**.
-3. Keep the executable and its accompanying files together.
+### Ask about several screenshots
 
-The [`app`](app) folder in this repository contains the same complete exported app.
+1. Press **F2** while listening.
+2. Use **Ctrl+Alt+S** for each region or **Ctrl+Alt+I** for photo files. A message such as **Screenshot 2/5 · F3 to send all** confirms the count.
+3. Press **F3** to send the originals in order, together with your saved instructions. For a custom question, use **Alt+C** instead.
 
-## First setup
-
-1. Complete the first-run setup, or open **Settings → Providers** to save and test your API key. You only need a key for the provider you choose.
-2. In **Capture → AI**, select your provider and model. For image questions, choose a model that supports images.
-3. Optionally add PDFs under **Documents**.
-4. Press **Start Listening**, then use **Ctrl+Alt+S** to select a screen region.
-
-Use **Ctrl+Alt+O** to reopen the control center from the tray. Choose **Dark** or **Classic** in **Settings → Appearance**.
+Press **F2** again to review the set. Use **Left / Right** to select a photo and **Delete** to remove it.
 
 ## Main shortcuts
 
 | Shortcut | Action |
 | --- | --- |
-| Ctrl+Alt+S | Capture a screen region |
-| Alt+C | Open prompt |
-| Esc+1 | Hide overlay |
-| Esc+2 | Show last answer |
-| Left / Right | Previous / next answer |
-| Up / Down | Scroll answer |
-| Ctrl+Alt+O | Open settings |
-| Ctrl+Alt+Shift+L | Start / stop listening |
+| Ctrl+Alt+H | Show or hide the compact help panel |
+| Ctrl+Alt+Shift+L | Start or stop listening |
+| Ctrl+Alt+S | Select a screen region |
+| F2 / F3 | Start or review a set / send it |
+| Ctrl+Alt+I | Add photo files |
+| Alt+C / F1 | Open a prompt / toggle follow-up mode |
+| Ctrl+Alt+P / M / R | Change provider, model or supported reasoning level |
+| Esc+1 / Esc+2 | Hide the answer / show the last answer |
+| Left / Right | Browse answers while listening |
+| Up / Down | Scroll the answer |
+| Ctrl+Alt+O | Open the control center |
 | Ctrl+Alt+Shift+Esc | Cancel the current request |
 
-Overlay shortcuts work while listening. Hold Esc and press 1/2, or press them quickly in sequence. Numpad keys also work; Esc alone also hides the overlay.
+For the full list, open the control center and press **Ctrl+3**. Pause listening to return the arrow keys to the app underneath.
 
-[All releases](https://github.com/rimikkusu/Snip/releases)
+## Updating Snip
+
+**Coming from v4.1.0?** Open **Settings → About → Check for updates**, choose **Get v4.2.0**, quit the old copy and run the new download from a fresh folder. Versions without a checker can use the download links above.
+
+**Starting with v4.2.0**, Snip checks GitHub at startup and hourly. Open **Settings → About** to check immediately. When an update is available, choose **Update and restart** in the control center. Snip verifies the signed release information and file contents before restarting. The executable keeps its filename, so existing shortcuts still work. Check **About** for the installed version.
+
+If an update is required, you can update or exit. If your folder is read-only or installation fails, use **Releases** to download the latest version manually.
+
+## Copyright and license
+
+Copyright © 2026 [rimikkusu](https://github.com/rimikkusu). All rights reserved.
+
+Snip is freeware. You may install and use it at no charge. Please share the official download link. Copying, repackaging, rebranding or redistributing Snip requires written permission, subject to the [Snip Freeware License](https://github.com/rimikkusu/Snip/blob/main/LICENSE.txt) and applicable law. [Third-party components](https://github.com/rimikkusu/Snip/blob/main/THIRD-PARTY-NOTICES.txt) retain their own licenses.
